@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/test/
+
+/test/*
+!/test/README.md
+!/test/model.ipynb
+!/test/preprocess_dataset1/
+
+/test/preprocess_dataset1/*
+!/test/preprocess_dataset1/preprocess.ipynb
