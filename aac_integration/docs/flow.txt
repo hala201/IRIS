@@ -1,0 +1,23 @@
+ #   PREDICTION   STATE AFTER     RESULT
+-----------------------------------------------
+ 1   BLINK        CANDIDATE       1/2 matches
+ 2   BLINK        LOCKED          SELECT emitted
+ 3   BLINK        LOCKED          Ignored
+ 4   BLINK        LOCKED          Ignored
+ 5   BLINK        LOCKED          Ignored
+ 6   NEUTRAL      LOCKED          1/2 neutrals
+ 7   NEUTRAL      IDLE            Lock released
+ 8   BLINK        CANDIDATE       1/2 matches
+ 9   BLINK        LOCKED          SELECT emitted
+10   BLINK        LOCKED          Ignored
+11   NEUTRAL      LOCKED          1/2 neutrals
+12   NEUTRAL      IDLE            Lock released
+13   RIGHT        CANDIDATE       1/2 matches
+14   RIGHT        LOCKED          NEXT emitted
+15   RIGHT        LOCKED          Ignored
+16   NEUTRAL      LOCKED          1/2 neutrals
+17   NEUTRAL      IDLE            Lock released
+18   LEFT         CANDIDATE       1/2 matches
+19   LEFT         LOCKED          PREVIOUS emitted
+20   NEUTRAL      LOCKED          1/2 neutrals
+21   NEUTRAL      IDLE            Lock released
