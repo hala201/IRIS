@@ -1,0 +1,25 @@
+scenario,strategy,expected_count,generated_count,expected_sequence,generated_sequence,matched_commands,extra_commands,missed_commands,precision,recall,exact_match
+normal_sequence,baseline,3,10,"['NEXT', 'PREVIOUS', 'SELECT']","['NEXT', 'NEXT', 'NEXT', 'NEXT', 'PREVIOUS', 'PREVIOUS', 'PREVIOUS', 'SELECT', 'SELECT', 'SELECT']",3,7,0,0.3,1.0,False
+normal_sequence,temporal,3,3,"['NEXT', 'PREVIOUS', 'SELECT']","['NEXT', 'PREVIOUS', 'SELECT']",3,0,0,1.0,1.0,True
+normal_sequence,state_machine,3,3,"['NEXT', 'PREVIOUS', 'SELECT']","['NEXT', 'PREVIOUS', 'SELECT']",3,0,0,1.0,1.0,True
+sustained_gesture,baseline,1,15,['SELECT'],"['SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT']",1,14,0,0.06666666666666667,1.0,False
+sustained_gesture,temporal,1,3,['SELECT'],"['SELECT', 'SELECT', 'SELECT']",1,2,0,0.3333333333333333,1.0,False
+sustained_gesture,state_machine,1,1,['SELECT'],['SELECT'],1,0,0,1.0,1.0,True
+repeated_intentional_selection,baseline,2,6,"['SELECT', 'SELECT']","['SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT']",2,4,0,0.3333333333333333,1.0,False
+repeated_intentional_selection,temporal,2,2,"['SELECT', 'SELECT']","['SELECT', 'SELECT']",2,0,0,1.0,1.0,True
+repeated_intentional_selection,state_machine,2,2,"['SELECT', 'SELECT']","['SELECT', 'SELECT']",2,0,0,1.0,1.0,True
+isolated_false_prediction,baseline,0,1,[],['NEXT'],0,1,0,0.0,,False
+isolated_false_prediction,temporal,0,0,[],[],0,0,0,,,True
+isolated_false_prediction,state_machine,0,0,[],[],0,0,0,,,True
+low_confidence_predictions,baseline,0,5,[],"['SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT']",0,5,0,0.0,,False
+low_confidence_predictions,temporal,0,0,[],[],0,0,0,,,True
+low_confidence_predictions,state_machine,0,0,[],[],0,0,0,,,True
+rapid_gestures,baseline,2,4,"['NEXT', 'SELECT']","['NEXT', 'NEXT', 'SELECT', 'SELECT']",2,2,0,0.5,1.0,False
+rapid_gestures,temporal,2,1,"['NEXT', 'SELECT']",['NEXT'],1,0,1,1.0,0.5,False
+rapid_gestures,state_machine,2,1,"['NEXT', 'SELECT']",['NEXT'],1,0,1,1.0,0.5,False
+intermittent_neutral_error,baseline,1,13,['SELECT'],"['SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT', 'SELECT']",1,12,0,0.07692307692307693,1.0,False
+intermittent_neutral_error,temporal,1,3,['SELECT'],"['SELECT', 'SELECT', 'SELECT']",1,2,0,0.3333333333333333,1.0,False
+intermittent_neutral_error,state_machine,1,1,['SELECT'],['SELECT'],1,0,0,1.0,1.0,True
+unknown_predictions,baseline,0,0,[],[],0,0,0,,,True
+unknown_predictions,temporal,0,0,[],[],0,0,0,,,True
+unknown_predictions,state_machine,0,0,[],[],0,0,0,,,True

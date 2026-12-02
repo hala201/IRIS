@@ -1,0 +1,334 @@
+scenario,strategy,timestamp,gesture,confidence,command,reason
+normal_sequence,baseline,0.0,NEUTRAL,0.98,,No mapped command
+normal_sequence,baseline,0.1,NEUTRAL,0.98,,No mapped command
+normal_sequence,baseline,0.2,RIGHT,0.95,NEXT,Command accepted
+normal_sequence,baseline,0.3,RIGHT,0.95,NEXT,Command accepted
+normal_sequence,baseline,0.4,RIGHT,0.95,NEXT,Command accepted
+normal_sequence,baseline,0.5,RIGHT,0.95,NEXT,Command accepted
+normal_sequence,baseline,0.6,NEUTRAL,0.98,,No mapped command
+normal_sequence,baseline,0.7,NEUTRAL,0.98,,No mapped command
+normal_sequence,baseline,0.8,LEFT,0.95,PREVIOUS,Command accepted
+normal_sequence,baseline,0.9,LEFT,0.95,PREVIOUS,Command accepted
+normal_sequence,baseline,1.0,LEFT,0.95,PREVIOUS,Command accepted
+normal_sequence,baseline,1.1,NEUTRAL,0.98,,No mapped command
+normal_sequence,baseline,1.2,NEUTRAL,0.98,,No mapped command
+normal_sequence,baseline,1.3,BLINK,0.95,SELECT,Command accepted
+normal_sequence,baseline,1.4,BLINK,0.95,SELECT,Command accepted
+normal_sequence,baseline,1.5,BLINK,0.95,SELECT,Command accepted
+normal_sequence,baseline,1.6,NEUTRAL,0.98,,No mapped command
+normal_sequence,baseline,1.7,NEUTRAL,0.98,,No mapped command
+normal_sequence,temporal,0.0,NEUTRAL,0.98,,Neutral detected
+normal_sequence,temporal,0.1,NEUTRAL,0.98,,Neutral reset
+normal_sequence,temporal,0.2,RIGHT,0.95,,Awaiting confirmation
+normal_sequence,temporal,0.3,RIGHT,0.95,NEXT,Command accepted
+normal_sequence,temporal,0.4,RIGHT,0.95,,Awaiting confirmation
+normal_sequence,temporal,0.5,RIGHT,0.95,,Cooldown active
+normal_sequence,temporal,0.6,NEUTRAL,0.98,,Neutral detected
+normal_sequence,temporal,0.7,NEUTRAL,0.98,,Neutral reset
+normal_sequence,temporal,0.8,LEFT,0.95,,Awaiting confirmation
+normal_sequence,temporal,0.9,LEFT,0.95,PREVIOUS,Command accepted
+normal_sequence,temporal,1.0,LEFT,0.95,,Awaiting confirmation
+normal_sequence,temporal,1.1,NEUTRAL,0.98,,Neutral detected
+normal_sequence,temporal,1.2,NEUTRAL,0.98,,Neutral reset
+normal_sequence,temporal,1.3,BLINK,0.95,,Awaiting confirmation
+normal_sequence,temporal,1.4,BLINK,0.95,SELECT,Command accepted
+normal_sequence,temporal,1.5,BLINK,0.95,,Awaiting confirmation
+normal_sequence,temporal,1.6,NEUTRAL,0.98,,Neutral detected
+normal_sequence,temporal,1.7,NEUTRAL,0.98,,Neutral reset
+normal_sequence,state_machine,0.0,NEUTRAL,0.98,,Neutral detected
+normal_sequence,state_machine,0.1,NEUTRAL,0.98,,Neutral reset
+normal_sequence,state_machine,0.2,RIGHT,0.95,,Awaiting confirmation
+normal_sequence,state_machine,0.3,RIGHT,0.95,NEXT,Command accepted
+normal_sequence,state_machine,0.4,RIGHT,0.95,,Awaiting neutral reset
+normal_sequence,state_machine,0.5,RIGHT,0.95,,Awaiting neutral reset
+normal_sequence,state_machine,0.6,NEUTRAL,0.98,,Neutral detected
+normal_sequence,state_machine,0.7,NEUTRAL,0.98,,Neutral reset
+normal_sequence,state_machine,0.8,LEFT,0.95,,Awaiting confirmation
+normal_sequence,state_machine,0.9,LEFT,0.95,PREVIOUS,Command accepted
+normal_sequence,state_machine,1.0,LEFT,0.95,,Awaiting neutral reset
+normal_sequence,state_machine,1.1,NEUTRAL,0.98,,Neutral detected
+normal_sequence,state_machine,1.2,NEUTRAL,0.98,,Neutral reset
+normal_sequence,state_machine,1.3,BLINK,0.95,,Awaiting confirmation
+normal_sequence,state_machine,1.4,BLINK,0.95,SELECT,Command accepted
+normal_sequence,state_machine,1.5,BLINK,0.95,,Awaiting neutral reset
+normal_sequence,state_machine,1.6,NEUTRAL,0.98,,Neutral detected
+normal_sequence,state_machine,1.7,NEUTRAL,0.98,,Neutral reset
+sustained_gesture,baseline,0.0,NEUTRAL,0.98,,No mapped command
+sustained_gesture,baseline,0.1,NEUTRAL,0.98,,No mapped command
+sustained_gesture,baseline,0.2,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,0.3,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,0.4,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,0.5,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,0.6,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,0.7,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,0.8,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,0.9,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,1.0,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,1.1,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,1.2,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,1.3,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,1.4,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,1.5,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,1.6,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,baseline,1.7,NEUTRAL,0.98,,No mapped command
+sustained_gesture,baseline,1.8,NEUTRAL,0.98,,No mapped command
+sustained_gesture,baseline,1.9,NEUTRAL,0.98,,No mapped command
+sustained_gesture,temporal,0.0,NEUTRAL,0.98,,Neutral detected
+sustained_gesture,temporal,0.1,NEUTRAL,0.98,,Neutral reset
+sustained_gesture,temporal,0.2,BLINK,0.95,,Awaiting confirmation
+sustained_gesture,temporal,0.3,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,temporal,0.4,BLINK,0.95,,Awaiting confirmation
+sustained_gesture,temporal,0.5,BLINK,0.95,,Cooldown active
+sustained_gesture,temporal,0.6,BLINK,0.95,,Cooldown active
+sustained_gesture,temporal,0.7,BLINK,0.95,,Cooldown active
+sustained_gesture,temporal,0.8,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,temporal,0.9,BLINK,0.95,,Awaiting confirmation
+sustained_gesture,temporal,1.0,BLINK,0.95,,Cooldown active
+sustained_gesture,temporal,1.1,BLINK,0.95,,Cooldown active
+sustained_gesture,temporal,1.2,BLINK,0.95,,Cooldown active
+sustained_gesture,temporal,1.3,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,temporal,1.4,BLINK,0.95,,Awaiting confirmation
+sustained_gesture,temporal,1.5,BLINK,0.95,,Cooldown active
+sustained_gesture,temporal,1.6,BLINK,0.95,,Cooldown active
+sustained_gesture,temporal,1.7,NEUTRAL,0.98,,Neutral detected
+sustained_gesture,temporal,1.8,NEUTRAL,0.98,,Neutral reset
+sustained_gesture,temporal,1.9,NEUTRAL,0.98,,Neutral reset
+sustained_gesture,state_machine,0.0,NEUTRAL,0.98,,Neutral detected
+sustained_gesture,state_machine,0.1,NEUTRAL,0.98,,Neutral reset
+sustained_gesture,state_machine,0.2,BLINK,0.95,,Awaiting confirmation
+sustained_gesture,state_machine,0.3,BLINK,0.95,SELECT,Command accepted
+sustained_gesture,state_machine,0.4,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,0.5,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,0.6,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,0.7,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,0.8,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,0.9,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,1.0,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,1.1,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,1.2,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,1.3,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,1.4,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,1.5,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,1.6,BLINK,0.95,,Awaiting neutral reset
+sustained_gesture,state_machine,1.7,NEUTRAL,0.98,,Neutral detected
+sustained_gesture,state_machine,1.8,NEUTRAL,0.98,,Neutral reset
+sustained_gesture,state_machine,1.9,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,baseline,0.0,NEUTRAL,0.98,,No mapped command
+repeated_intentional_selection,baseline,0.1,NEUTRAL,0.98,,No mapped command
+repeated_intentional_selection,baseline,0.2,BLINK,0.95,SELECT,Command accepted
+repeated_intentional_selection,baseline,0.3,BLINK,0.95,SELECT,Command accepted
+repeated_intentional_selection,baseline,0.4,BLINK,0.95,SELECT,Command accepted
+repeated_intentional_selection,baseline,0.5,NEUTRAL,0.98,,No mapped command
+repeated_intentional_selection,baseline,0.6,NEUTRAL,0.98,,No mapped command
+repeated_intentional_selection,baseline,0.7,NEUTRAL,0.98,,No mapped command
+repeated_intentional_selection,baseline,0.8,NEUTRAL,0.98,,No mapped command
+repeated_intentional_selection,baseline,0.9,NEUTRAL,0.98,,No mapped command
+repeated_intentional_selection,baseline,1.0,NEUTRAL,0.98,,No mapped command
+repeated_intentional_selection,baseline,1.1,BLINK,0.95,SELECT,Command accepted
+repeated_intentional_selection,baseline,1.2,BLINK,0.95,SELECT,Command accepted
+repeated_intentional_selection,baseline,1.3,BLINK,0.95,SELECT,Command accepted
+repeated_intentional_selection,baseline,1.4,NEUTRAL,0.98,,No mapped command
+repeated_intentional_selection,baseline,1.5,NEUTRAL,0.98,,No mapped command
+repeated_intentional_selection,temporal,0.0,NEUTRAL,0.98,,Neutral detected
+repeated_intentional_selection,temporal,0.1,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,temporal,0.2,BLINK,0.95,,Awaiting confirmation
+repeated_intentional_selection,temporal,0.3,BLINK,0.95,SELECT,Command accepted
+repeated_intentional_selection,temporal,0.4,BLINK,0.95,,Awaiting confirmation
+repeated_intentional_selection,temporal,0.5,NEUTRAL,0.98,,Neutral detected
+repeated_intentional_selection,temporal,0.6,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,temporal,0.7,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,temporal,0.8,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,temporal,0.9,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,temporal,1.0,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,temporal,1.1,BLINK,0.95,,Awaiting confirmation
+repeated_intentional_selection,temporal,1.2,BLINK,0.95,SELECT,Command accepted
+repeated_intentional_selection,temporal,1.3,BLINK,0.95,,Awaiting confirmation
+repeated_intentional_selection,temporal,1.4,NEUTRAL,0.98,,Neutral detected
+repeated_intentional_selection,temporal,1.5,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,state_machine,0.0,NEUTRAL,0.98,,Neutral detected
+repeated_intentional_selection,state_machine,0.1,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,state_machine,0.2,BLINK,0.95,,Awaiting confirmation
+repeated_intentional_selection,state_machine,0.3,BLINK,0.95,SELECT,Command accepted
+repeated_intentional_selection,state_machine,0.4,BLINK,0.95,,Awaiting neutral reset
+repeated_intentional_selection,state_machine,0.5,NEUTRAL,0.98,,Neutral detected
+repeated_intentional_selection,state_machine,0.6,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,state_machine,0.7,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,state_machine,0.8,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,state_machine,0.9,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,state_machine,1.0,NEUTRAL,0.98,,Neutral reset
+repeated_intentional_selection,state_machine,1.1,BLINK,0.95,,Awaiting confirmation
+repeated_intentional_selection,state_machine,1.2,BLINK,0.95,SELECT,Command accepted
+repeated_intentional_selection,state_machine,1.3,BLINK,0.95,,Awaiting neutral reset
+repeated_intentional_selection,state_machine,1.4,NEUTRAL,0.98,,Neutral detected
+repeated_intentional_selection,state_machine,1.5,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,baseline,0.0,NEUTRAL,0.98,,No mapped command
+isolated_false_prediction,baseline,0.1,NEUTRAL,0.98,,No mapped command
+isolated_false_prediction,baseline,0.2,NEUTRAL,0.98,,No mapped command
+isolated_false_prediction,baseline,0.3,NEUTRAL,0.98,,No mapped command
+isolated_false_prediction,baseline,0.4,RIGHT,0.95,NEXT,Command accepted
+isolated_false_prediction,baseline,0.5,NEUTRAL,0.98,,No mapped command
+isolated_false_prediction,baseline,0.6,NEUTRAL,0.98,,No mapped command
+isolated_false_prediction,baseline,0.7,NEUTRAL,0.98,,No mapped command
+isolated_false_prediction,baseline,0.8,NEUTRAL,0.98,,No mapped command
+isolated_false_prediction,temporal,0.0,NEUTRAL,0.98,,Neutral detected
+isolated_false_prediction,temporal,0.1,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,temporal,0.2,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,temporal,0.3,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,temporal,0.4,RIGHT,0.95,,Awaiting confirmation
+isolated_false_prediction,temporal,0.5,NEUTRAL,0.98,,Neutral detected
+isolated_false_prediction,temporal,0.6,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,temporal,0.7,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,temporal,0.8,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,state_machine,0.0,NEUTRAL,0.98,,Neutral detected
+isolated_false_prediction,state_machine,0.1,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,state_machine,0.2,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,state_machine,0.3,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,state_machine,0.4,RIGHT,0.95,,Awaiting confirmation
+isolated_false_prediction,state_machine,0.5,NEUTRAL,0.98,,Neutral detected
+isolated_false_prediction,state_machine,0.6,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,state_machine,0.7,NEUTRAL,0.98,,Neutral reset
+isolated_false_prediction,state_machine,0.8,NEUTRAL,0.98,,Neutral reset
+low_confidence_predictions,baseline,0.0,NEUTRAL,0.98,,No mapped command
+low_confidence_predictions,baseline,0.1,NEUTRAL,0.98,,No mapped command
+low_confidence_predictions,baseline,0.2,BLINK,0.45,SELECT,Command accepted
+low_confidence_predictions,baseline,0.3,BLINK,0.45,SELECT,Command accepted
+low_confidence_predictions,baseline,0.4,BLINK,0.45,SELECT,Command accepted
+low_confidence_predictions,baseline,0.5,BLINK,0.45,SELECT,Command accepted
+low_confidence_predictions,baseline,0.6,BLINK,0.45,SELECT,Command accepted
+low_confidence_predictions,baseline,0.7,NEUTRAL,0.98,,No mapped command
+low_confidence_predictions,baseline,0.8,NEUTRAL,0.98,,No mapped command
+low_confidence_predictions,temporal,0.0,NEUTRAL,0.98,,Neutral detected
+low_confidence_predictions,temporal,0.1,NEUTRAL,0.98,,Neutral reset
+low_confidence_predictions,temporal,0.2,BLINK,0.45,,Low confidence
+low_confidence_predictions,temporal,0.3,BLINK,0.45,,Low confidence
+low_confidence_predictions,temporal,0.4,BLINK,0.45,,Low confidence
+low_confidence_predictions,temporal,0.5,BLINK,0.45,,Low confidence
+low_confidence_predictions,temporal,0.6,BLINK,0.45,,Low confidence
+low_confidence_predictions,temporal,0.7,NEUTRAL,0.98,,Neutral detected
+low_confidence_predictions,temporal,0.8,NEUTRAL,0.98,,Neutral reset
+low_confidence_predictions,state_machine,0.0,NEUTRAL,0.98,,Neutral detected
+low_confidence_predictions,state_machine,0.1,NEUTRAL,0.98,,Neutral reset
+low_confidence_predictions,state_machine,0.2,BLINK,0.45,,Low confidence
+low_confidence_predictions,state_machine,0.3,BLINK,0.45,,Low confidence
+low_confidence_predictions,state_machine,0.4,BLINK,0.45,,Low confidence
+low_confidence_predictions,state_machine,0.5,BLINK,0.45,,Low confidence
+low_confidence_predictions,state_machine,0.6,BLINK,0.45,,Low confidence
+low_confidence_predictions,state_machine,0.7,NEUTRAL,0.98,,Neutral detected
+low_confidence_predictions,state_machine,0.8,NEUTRAL,0.98,,Neutral reset
+rapid_gestures,baseline,0.0,NEUTRAL,0.98,,No mapped command
+rapid_gestures,baseline,0.1,NEUTRAL,0.98,,No mapped command
+rapid_gestures,baseline,0.2,RIGHT,0.95,NEXT,Command accepted
+rapid_gestures,baseline,0.3,RIGHT,0.95,NEXT,Command accepted
+rapid_gestures,baseline,0.4,NEUTRAL,0.98,,No mapped command
+rapid_gestures,baseline,0.5,NEUTRAL,0.98,,No mapped command
+rapid_gestures,baseline,0.6,BLINK,0.95,SELECT,Command accepted
+rapid_gestures,baseline,0.7,BLINK,0.95,SELECT,Command accepted
+rapid_gestures,baseline,0.8,NEUTRAL,0.98,,No mapped command
+rapid_gestures,baseline,0.9,NEUTRAL,0.98,,No mapped command
+rapid_gestures,temporal,0.0,NEUTRAL,0.98,,Neutral detected
+rapid_gestures,temporal,0.1,NEUTRAL,0.98,,Neutral reset
+rapid_gestures,temporal,0.2,RIGHT,0.95,,Awaiting confirmation
+rapid_gestures,temporal,0.3,RIGHT,0.95,NEXT,Command accepted
+rapid_gestures,temporal,0.4,NEUTRAL,0.98,,Neutral detected
+rapid_gestures,temporal,0.5,NEUTRAL,0.98,,Neutral reset
+rapid_gestures,temporal,0.6,BLINK,0.95,,Awaiting confirmation
+rapid_gestures,temporal,0.7,BLINK,0.95,,Cooldown active
+rapid_gestures,temporal,0.8,NEUTRAL,0.98,,Neutral detected
+rapid_gestures,temporal,0.9,NEUTRAL,0.98,,Neutral reset
+rapid_gestures,state_machine,0.0,NEUTRAL,0.98,,Neutral detected
+rapid_gestures,state_machine,0.1,NEUTRAL,0.98,,Neutral reset
+rapid_gestures,state_machine,0.2,RIGHT,0.95,,Awaiting confirmation
+rapid_gestures,state_machine,0.3,RIGHT,0.95,NEXT,Command accepted
+rapid_gestures,state_machine,0.4,NEUTRAL,0.98,,Neutral detected
+rapid_gestures,state_machine,0.5,NEUTRAL,0.98,,Neutral reset
+rapid_gestures,state_machine,0.6,BLINK,0.95,,Awaiting confirmation
+rapid_gestures,state_machine,0.7,BLINK,0.95,,Cooldown active
+rapid_gestures,state_machine,0.8,NEUTRAL,0.98,,Neutral detected
+rapid_gestures,state_machine,0.9,NEUTRAL,0.98,,Neutral reset
+intermittent_neutral_error,baseline,0.0,NEUTRAL,0.98,,No mapped command
+intermittent_neutral_error,baseline,0.1,NEUTRAL,0.98,,No mapped command
+intermittent_neutral_error,baseline,0.2,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,0.3,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,0.4,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,0.5,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,0.6,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,0.7,NEUTRAL,0.98,,No mapped command
+intermittent_neutral_error,baseline,0.8,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,0.9,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,1.0,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,1.1,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,1.2,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,1.3,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,1.4,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,1.5,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,baseline,1.6,NEUTRAL,0.98,,No mapped command
+intermittent_neutral_error,baseline,1.7,NEUTRAL,0.98,,No mapped command
+intermittent_neutral_error,baseline,1.8,NEUTRAL,0.98,,No mapped command
+intermittent_neutral_error,temporal,0.0,NEUTRAL,0.98,,Neutral detected
+intermittent_neutral_error,temporal,0.1,NEUTRAL,0.98,,Neutral reset
+intermittent_neutral_error,temporal,0.2,BLINK,0.95,,Awaiting confirmation
+intermittent_neutral_error,temporal,0.3,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,temporal,0.4,BLINK,0.95,,Awaiting confirmation
+intermittent_neutral_error,temporal,0.5,BLINK,0.95,,Cooldown active
+intermittent_neutral_error,temporal,0.6,BLINK,0.95,,Cooldown active
+intermittent_neutral_error,temporal,0.7,NEUTRAL,0.98,,Neutral detected
+intermittent_neutral_error,temporal,0.8,BLINK,0.95,,Awaiting confirmation
+intermittent_neutral_error,temporal,0.9,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,temporal,1.0,BLINK,0.95,,Awaiting confirmation
+intermittent_neutral_error,temporal,1.1,BLINK,0.95,,Cooldown active
+intermittent_neutral_error,temporal,1.2,BLINK,0.95,,Cooldown active
+intermittent_neutral_error,temporal,1.3,BLINK,0.95,,Cooldown active
+intermittent_neutral_error,temporal,1.4,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,temporal,1.5,BLINK,0.95,,Awaiting confirmation
+intermittent_neutral_error,temporal,1.6,NEUTRAL,0.98,,Neutral detected
+intermittent_neutral_error,temporal,1.7,NEUTRAL,0.98,,Neutral reset
+intermittent_neutral_error,temporal,1.8,NEUTRAL,0.98,,Neutral reset
+intermittent_neutral_error,state_machine,0.0,NEUTRAL,0.98,,Neutral detected
+intermittent_neutral_error,state_machine,0.1,NEUTRAL,0.98,,Neutral reset
+intermittent_neutral_error,state_machine,0.2,BLINK,0.95,,Awaiting confirmation
+intermittent_neutral_error,state_machine,0.3,BLINK,0.95,SELECT,Command accepted
+intermittent_neutral_error,state_machine,0.4,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,0.5,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,0.6,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,0.7,NEUTRAL,0.98,,Neutral detected
+intermittent_neutral_error,state_machine,0.8,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,0.9,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,1.0,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,1.1,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,1.2,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,1.3,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,1.4,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,1.5,BLINK,0.95,,Awaiting neutral reset
+intermittent_neutral_error,state_machine,1.6,NEUTRAL,0.98,,Neutral detected
+intermittent_neutral_error,state_machine,1.7,NEUTRAL,0.98,,Neutral reset
+intermittent_neutral_error,state_machine,1.8,NEUTRAL,0.98,,Neutral reset
+unknown_predictions,baseline,0.0,NEUTRAL,0.98,,No mapped command
+unknown_predictions,baseline,0.1,NEUTRAL,0.98,,No mapped command
+unknown_predictions,baseline,0.2,UNKNOWN,0.9,,No mapped command
+unknown_predictions,baseline,0.3,UNKNOWN,0.9,,No mapped command
+unknown_predictions,baseline,0.4,UNKNOWN,0.9,,No mapped command
+unknown_predictions,baseline,0.5,UNKNOWN,0.9,,No mapped command
+unknown_predictions,baseline,0.6,UNKNOWN,0.9,,No mapped command
+unknown_predictions,baseline,0.7,UNKNOWN,0.9,,No mapped command
+unknown_predictions,baseline,0.8,NEUTRAL,0.98,,No mapped command
+unknown_predictions,baseline,0.9,NEUTRAL,0.98,,No mapped command
+unknown_predictions,temporal,0.0,NEUTRAL,0.98,,Neutral detected
+unknown_predictions,temporal,0.1,NEUTRAL,0.98,,Neutral reset
+unknown_predictions,temporal,0.2,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,temporal,0.3,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,temporal,0.4,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,temporal,0.5,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,temporal,0.6,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,temporal,0.7,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,temporal,0.8,NEUTRAL,0.98,,Neutral detected
+unknown_predictions,temporal,0.9,NEUTRAL,0.98,,Neutral reset
+unknown_predictions,state_machine,0.0,NEUTRAL,0.98,,Neutral detected
+unknown_predictions,state_machine,0.1,NEUTRAL,0.98,,Neutral reset
+unknown_predictions,state_machine,0.2,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,state_machine,0.3,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,state_machine,0.4,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,state_machine,0.5,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,state_machine,0.6,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,state_machine,0.7,UNKNOWN,0.9,,Unsupported gesture
+unknown_predictions,state_machine,0.8,NEUTRAL,0.98,,Neutral detected
+unknown_predictions,state_machine,0.9,NEUTRAL,0.98,,Neutral reset
